@@ -1,6 +1,9 @@
 using System.Text;
 
-namespace Praktuchna_9_Stepoviy;
+namespace Praktuchna_9_Stepoviy.UI;
+
+using Praktuchna_9_Stepoviy.Models;
+
 
 public class MenuHandler
 {

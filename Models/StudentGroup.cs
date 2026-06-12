@@ -1,6 +1,6 @@
 using System.Text;
 
-namespace Praktuchna_9_Stepoviy;
+namespace Praktuchna_9_Stepoviy.Models;
 
 // ═══════════════════════════════════════════════════════
 // РОЗШИРЕНА ГРУПА СТУДЕНТІВ на основі Repository<Student>

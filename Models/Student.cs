@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace Praktuchna_9_Stepoviy;
+namespace Praktuchna_9_Stepoviy.Models;
 
 // ═══════════════════════════════════════════════════════
 // БАЗОВІ КЛАСИ (спрощена ієрархія з ПР5)

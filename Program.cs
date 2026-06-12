@@ -1,4 +1,7 @@
 using Praktuchna_9_Stepoviy;
+using Praktuchna_9_Stepoviy.Models;
+using Praktuchna_9_Stepoviy.UI;
+
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
 Console.InputEncoding  = System.Text.Encoding.UTF8;
